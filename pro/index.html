@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ Chatbot</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div>
+          <h1>FAQ Chatbot</h1>
+          <p>Ask questions and get quick answers powered by OpenAI.</p>
+        </div>
+        <div class="api-key-panel">
+          <input
+            id="api-key-input"
+            type="password"
+            placeholder="Enter OpenAI API Key"
+          />
+          <button id="save-api-key" type="button">Save Key</button>
+        </div>
+      </header>
+
+      <main class="chat-container">
+        <div id="chat-window" class="chat-window" aria-live="polite"></div>
+      </main>
+
+      <form id="chat-form" class="chat-form">
+        <label class="sr-only" for="user-input">Type your question</label>
+        <input
+          id="user-input"
+          type="text"
+          placeholder="Ask a FAQ question..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="submit">Send</button>
+      </form>
+
+      <footer class="app-footer">
+        <p>
+          Enter your OpenAI API key once and save it locally in the browser. It
+          will be used to power the FAQ chatbot.
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
